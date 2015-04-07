@@ -13,3 +13,7 @@ where i added
 (in www/js/app.js)
  var options = { timeout: 30000, enableHighAccuracy: true, maximumAge: 50000 };
 and i passed options for the getcurrentposion function
+
+Create icons and splash screen
+
+Follow this http://blog.ionic.io/automating-icons-and-splash-screens/
